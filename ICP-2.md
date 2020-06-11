@@ -95,17 +95,16 @@ Note: Your program should work for any number of lines.
 
 **Problem Description**
 1. to import a file from a particular location on the computer as a text file.
-2. we will define a sequence of characters that will define a search pattern
-3. We will write command that would return all the words with the number of characters in the file
-4. we will use the dict() function which will give the key-value pairs in the uploaded text file. 
-5. The next command will read the number of lines in the file
-3. A for loop is used to read through each line in the file.
-4. Every line in the text file is split into a list of words individually using split().
-5. The number of words in each line is counted and the count variable is incremented.
-6. The number of different words in the file is printed.
-7. After printing the number of each type of words, the next step is to write a file where the reult of count words can be seen.
-8. This is done by using a write file syntax.
-9. the write file will show the number of words in a text file format and saved in the file.
+2. We will write command that would return all the words with the number of characters in the file
+3. we will use the dict() function which will give the key-value pairs in the uploaded text file. 
+4. The next command will read the number of lines in the file
+5. A for loop is used to read through each line in the file.
+6. Every line in the text file is split into a list of words individually using split().
+7. The number of words in each line is counted and the count variable is incremented.
+8. The number of different words in the file is printed.
+9. After printing the number of each type of words, the next step is to write a file where the reult of count words can be seen.
+10. This is done by using a write file syntax.
+11. the write file will show the number of words in a text file format and saved in the file.
  
 
 **Program/ Source Code**
