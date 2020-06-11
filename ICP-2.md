@@ -45,6 +45,7 @@ kilo = [item/2.2 for item in weightlist]
 print (kilo)
 
 **Program 2** 
+
 Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
 Str = “Good evening”
 Output: Go vnn
@@ -75,7 +76,8 @@ Go vnn
 Process finished with exit code 0
 
 **Program 3:**
-•	Write a python program to find the wordcount in a file for each line and then print the output. Finally store the output back to the file.
+
+Write a python program to find the wordcount in a file for each line and then print the output. Finally store the output back to the file.
        Input: a file includes two line
        Python Course
        Deep Learning Course 
